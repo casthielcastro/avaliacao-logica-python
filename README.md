@@ -7,6 +7,8 @@ Python  →  URL /exec (Apps Script)  →  Planilha
 Python  ←  URL /exec (Apps Script)  ←  Planilha
 ```
 
+**Planilha usada no projeto:** [Avaliação Final - Mensagens](https://docs.google.com/spreadsheets/d/19QEIz4rFP5A_mXRcrLukzNjXy1GWlhPPtmIVzyEAXU8/edit?usp=sharing) (somente leitura)
+
 ## Arquivos
 
 ```
